@@ -1,0 +1,479 @@
+{
+  "opportunities": [
+    {
+      "title": "Expansion of Energy Storage Solutions",
+      "impact": "High",
+      "description": "Tesla achieved record energy storage deployments, with Powerwall crossing 1 GWh and Megapack deployments driving significant gross profit. The company plans to scale Megapack 3 and Megablock production at Megafactory Houston in 2026, supporting grid stability and base load energy needs. The Virtual Power Plant network supported over 89,000 events and saved $1 billion in electricity bills, highlighting strong market demand.",
+      "evidence_ids": [
+        1,
+        3,
+        12
+      ],
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "ir_pdf",
+          "title": "TSLA-Q4-2025-Update.pdf",
+          "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf",
+          "date": ""
+        },
+        {
+          "source": "sec_edgar",
+          "title": "Tesla exhibit (2025-04-22)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025018851/exhbit991.htm",
+          "date": "2025-04-22"
+        },
+        {
+          "source": "sec_edgar",
+          "title": "Tesla exhibit (2026-01-28)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm",
+          "date": "2026-01-28"
+        }
+      ],
+      "evidence_count": 3
+    },
+    {
+      "title": "Robotaxi and Autonomous Vehicle Rollout",
+      "impact": "High",
+      "description": "Tesla is expanding its robotaxi services in multiple states, with plans to operate in about a dozen states by the end of 2026. The company has received regulatory approval for autonomous testing in Nevada and is taking a cautious approach to ensure safety. This aligns with Elon Musk's vision of integrating FSD and robotaxi services into Tesla's broader transportation ecosystem.",
+      "evidence_ids": [
+        5,
+        6,
+        12
+      ],
+      "confidence": 0.9,
+      "evidence": [
+        {
+          "source": "gdelt_news",
+          "title": "Tesla Robotaxi applies for permit with Nevada for commercial ride hailing operations | Road Warrior | News",
+          "url": "https://www.reviewjournal.com/news/news-columns/road-warrior/tesla-robotaxi-appears-to-be-gearing-up-for-vegas-launch-3841256/",
+          "date": "2026-06-22"
+        },
+        {
+          "source": "gdelt_news",
+          "title": "Is Tesla , Inc . ( TSLA ) A Good Stock To Buy Now ? ",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-inc-tsla-good-stock-145435878.html",
+          "date": "2026-06-15"
+        },
+        {
+          "source": "sec_edgar",
+          "title": "Tesla exhibit (2026-01-28)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm",
+          "date": "2026-01-28"
+        }
+      ],
+      "evidence_count": 3
+    },
+    {
+      "title": "Optimus Humanoid Robot Development",
+      "impact": "High",
+      "description": "Tesla is leveraging its EV manufacturing expertise and AI capabilities to develop the Optimus humanoid robot. The company has built a strong supply chain for Optimus and is expected to benefit from its existing AI infrastructure. Optimus is positioned as a general-purpose machine capable of handling tasks in factories and homes, with potential for mass production.",
+      "evidence_ids": [
+        2,
+        4,
+        6,
+        7,
+        11
+      ],
+      "confidence": 0.9,
+      "evidence": [
+        {
+          "source": "gdelt_news",
+          "title": "Tesla Optimus Could Drive Huge Revenue Upside , Analyst Says",
+          "url": "https://finance.yahoo.com/sectors/technology/articles/teslas-optimus-could-drive-huge-120057147.html",
+          "date": "2026-06-16"
+        },
+        {
+          "source": "gdelt_news",
+          "title": "The Humanoid Robots You Can Actually Buy Right Now",
+          "url": "https://www.forbes.com/sites/bernardmarr/2026/06/17/the-humanoid-robots-you-can-actually-buy-right-now/",
+          "date": "2026-06-17"
+        },
+        {
+          "source": "gdelt_news",
+          "title": "Is Tesla , Inc . ( TSLA ) A Good Stock To Buy Now ? ",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-inc-tsla-good-stock-145435878.html",
+          "date": "2026-06-15"
+        },
+        {
+          "source": "gdelt_news",
+          "title": "SpaceX Could Acquire Tesla and Wall Street Is Now Treating It as a Real Possibility",
+          "url": "https://www.ibtimes.com.au/spacex-tesla-merger-speculation-1870839",
+          "date": "2026-06-18"
+        },
+        {
+          "source": "gdelt_news",
+          "title": "Xiaomi Rumored to be Working on Robot Arm For Automatic EV Charging",
+          "url": "https://www.itechpost.com/articles/236365/20260617/xiaomi-rumored-working-robot-arm-automatic-ev-charging.htm",
+          "date": "2026-06-18"
+        }
+      ],
+      "evidence_count": 5
+    },
+    {
+      "title": "Integration of AI and Robotics",
+      "impact": "High",
+      "description": "Tesla is investing heavily in AI and robotics, with Optimus and robotaxi platforms forming key components of its future strategy. The company's AI expertise and vertical integration provide a competitive edge in developing autonomous systems. The potential merger with SpaceX could further concentrate AI investments and enhance Musk's control over emerging AI platforms.",
+      "evidence_ids": [
+        6,
+        7,
+        10
+      ],
+      "confidence": 0.85,
+      "evidence": [
+        {
+          "source": "gdelt_news",
+          "title": "Is Tesla , Inc . ( TSLA ) A Good Stock To Buy Now ? ",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-inc-tsla-good-stock-145435878.html",
+          "date": "2026-06-15"
+        },
+        {
+          "source": "gdelt_news",
+          "title": "SpaceX Could Acquire Tesla and Wall Street Is Now Treating It as a Real Possibility",
+          "url": "https://www.ibtimes.com.au/spacex-tesla-merger-speculation-1870839",
+          "date": "2026-06-18"
+        },
+        {
+          "source": "gdelt_news",
+          "title": "OpenAI Just Launched a Robotics Division . Should Tesla Investors Be Worried ? ",
+          "url": "https://www.fool.com/investing/2026/06/14/openai-launch-robotics-division-tesla-worry/",
+          "date": "2026-06-14"
+        }
+      ],
+      "evidence_count": 3
+    },
+    {
+      "title": "Global Energy Infrastructure Expansion",
+      "impact": "Medium",
+      "description": "Tesla's energy storage solutions, including Powerwall and Megapack, are critical for supporting the electrification of the economy and grid stability. The company's global Supercharger network and real-time energy control platforms position it to benefit from the growing demand for renewable energy and storage solutions. The expansion of its energy infrastructure is expected to drive long-term growth.",
+      "evidence_ids": [
+        1,
+        3,
+        6,
+        9,
+        12
+      ],
+      "confidence": 0.8,
+      "evidence": [
+        {
+          "source": "ir_pdf",
+          "title": "TSLA-Q4-2025-Update.pdf",
+          "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf",
+          "date": ""
+        },
+        {
+          "source": "sec_edgar",
+          "title": "Tesla exhibit (2025-04-22)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025018851/exhbit991.htm",
+          "date": "2025-04-22"
+        },
+        {
+          "source": "gdelt_news",
+          "title": "Is Tesla , Inc . ( TSLA ) A Good Stock To Buy Now ? ",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-inc-tsla-good-stock-145435878.html",
+          "date": "2026-06-15"
+        },
+        {
+          "source": "sec_edgar",
+          "title": "Tesla 10-K (2025-01-30)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+          "date": "2025-01-30"
+        },
+        {
+          "source": "sec_edgar",
+          "title": "Tesla exhibit (2026-01-28)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm",
+          "date": "2026-01-28"
+        }
+      ],
+      "evidence_count": 5
+    }
+  ],
+  "risks": [
+    {
+      "title": "Supply Chain and Production Challenges",
+      "category": "Operational",
+      "severity": "High",
+      "description": "Tesla faces operational risks due to its reliance on direct delivery models and the complexity of managing global supply chains. The company has experienced challenges with deliveries at increasing volumes, particularly in international markets with long transit times. Additionally, supply chain restrictions may impact global costs and availability, affecting vehicle production and facility expansions. These challenges could lead to production delays and affect financial performance.",
+      "evidence_ids": [
+        1,
+        14
+      ],
+      "confidence": 0.9,
+      "evidence": [
+        {
+          "source": "sec_edgar",
+          "title": "Tesla 10-K (2026-01-29)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+          "date": "2026-01-29"
+        },
+        {
+          "source": "sec_edgar",
+          "title": "Tesla 10-Q (2025-04-23)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025018911/tsla-20250331.htm",
+          "date": "2025-04-23"
+        }
+      ],
+      "evidence_count": 2
+    },
+    {
+      "title": "Intense Competition",
+      "category": "Competitive",
+      "severity": "High",
+      "description": "Tesla faces significant competition from established automakers and new entrants, many of which have more resources and better-established operations. Competitors may benefit more from domestic manufacturing incentives, potentially reducing Tesla's profitability. Increased competition could lead to lower sales, price reductions, and loss of market share, harming financial results.",
+      "evidence_ids": [
+        5,
+        10
+      ],
+      "confidence": 0.85,
+      "evidence": [
+        {
+          "source": "sec_edgar",
+          "title": "Tesla 10-K (2025-01-30)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+          "date": "2025-01-30"
+        },
+        {
+          "source": "sec_edgar",
+          "title": "Tesla 10-K (2026-01-29)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+          "date": "2026-01-29"
+        }
+      ],
+      "evidence_count": 2
+    },
+    {
+      "title": "Regulatory and Compliance Risks",
+      "category": "Regulatory",
+      "severity": "High",
+      "description": "Tesla is subject to ongoing regulatory scrutiny, including investigations by agencies like the NHTSA, SEC, and DOJ. The company regularly receives requests for information on technology, compliance, data privacy, and cybersecurity. Noncompliance with evolving privacy and cybersecurity laws, particularly in China and other jurisdictions, could result in significant penalties or legal liability.",
+      "evidence_ids": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "sec_edgar",
+          "title": "Tesla 10-Q (2025-10-23)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045968/tsla-20250930.htm",
+          "date": "2025-10-23"
+        },
+        {
+          "source": "sec_edgar",
+          "title": "Tesla 10-Q (2025-07-24)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025035806/tsla-20250630.htm",
+          "date": "2025-07-24"
+        },
+        {
+          "source": "sec_edgar",
+          "title": "Tesla 10-K (2025-01-30)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+          "date": "2025-01-30"
+        },
+        {
+          "source": "sec_edgar",
+          "title": "Tesla 10-K (2025-01-30)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+          "date": "2025-01-30"
+        }
+      ],
+      "evidence_count": 4
+    },
+    {
+      "title": "Safety and Autopilot Concerns",
+      "category": "Safety",
+      "severity": "High",
+      "description": "Tesla has been accused of inflating safety claims related to its Full Self-Driving (FSD) system. Critics argue that Tesla's safety metrics are flawed, using only incidents with airbag deployments and comparing data to older vehicles lacking modern safety features. These allegations could harm the company's reputation and consumer trust in its autonomous driving technology.",
+      "evidence_ids": [
+        3
+      ],
+      "confidence": 0.9,
+      "evidence": [
+        {
+          "source": "gdelt_news",
+          "title": "Tesla Accused of Inflating Self - Driving Safety Claims",
+          "url": "https://oilprice.com/Energy/Energy-General/Tesla-Accused-of-Inflating-Self-Driving-Safety-Claims.html",
+          "date": "2026-06-15"
+        }
+      ],
+      "evidence_count": 1
+    },
+    {
+      "title": "Demand and Market Development Risks",
+      "category": "Demand",
+      "severity": "Medium",
+      "description": "Electric vehicles still represent a small percentage of overall vehicle sales, and market development may be slower than expected. If demand for Tesla vehicles decreases or if the market for electric vehicles does not develop as anticipated, the company's business, financial condition, and operating results could be harmed. Additionally, Tesla's reliance on a small number of key markets like China and Europe introduces regional risk.",
+      "evidence_ids": [
+        2,
+        5
+      ],
+      "confidence": 0.8,
+      "evidence": [
+        {
+          "source": "sec_edgar",
+          "title": "Tesla 10-K (2026-01-29)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+          "date": "2026-01-29"
+        },
+        {
+          "source": "sec_edgar",
+          "title": "Tesla 10-K (2025-01-30)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+          "date": "2025-01-30"
+        }
+      ],
+      "evidence_count": 2
+    }
+  ],
+  "trends": [
+    {
+      "title": "Electric Vehicle Market Growth",
+      "direction": "Rising",
+      "description": "The electric vehicle market is expanding, with increased interest and adoption, although electric vehicles still constitute a small percentage of overall vehicle sales. Tesla faces competition from both established and new manufacturers entering the EV market, which is generally competitive, cyclical, and volatile. The market's growth is influenced by factors such as consumer perceptions, government incentives, and oil price volatility.",
+      "evidence_ids": [
+        1,
+        4,
+        6
+      ],
+      "confidence": 0.9,
+      "evidence": [
+        {
+          "source": "sec_edgar",
+          "title": "Tesla 10-K (2025-01-30)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+          "date": "2025-01-30"
+        },
+        {
+          "source": "sec_edgar",
+          "title": "Tesla 10-K (2025-01-30)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+          "date": "2025-01-30"
+        },
+        {
+          "source": "sec_edgar",
+          "title": "Tesla 10-K (2025-01-30)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+          "date": "2025-01-30"
+        }
+      ],
+      "evidence_count": 3
+    },
+    {
+      "title": "AI and Autonomous Driving Development",
+      "direction": "Emerging",
+      "description": "Tesla is heavily investing in AI and autonomous driving technologies, applying learnings from self-driving systems to develop humanoid robots like Optimus. The company utilizes custom-designed inference chips and vision-based technologies to train neural networks, with ongoing advancements in Full Self-Driving (FSD) systems. The transition to end-to-end (E2E) autonomy is a key trend, with Tesla's FSD V12-V14 systems leading the way.",
+      "evidence_ids": [
+        2,
+        11,
+        14
+      ],
+      "confidence": 0.85,
+      "evidence": [
+        {
+          "source": "sec_edgar",
+          "title": "Tesla 10-K (2026-01-29)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+          "date": "2026-01-29"
+        },
+        {
+          "source": "sec_edgar",
+          "title": "Tesla 10-K (2026-01-29)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+          "date": "2026-01-29"
+        },
+        {
+          "source": "arxiv",
+          "title": "The Era of End-to-End Autonomy: Transitioning from Rule-Based Driving to Large Driving Models",
+          "url": "https://arxiv.org/abs/2603.16050v1",
+          "date": "2026-03-17"
+        }
+      ],
+      "evidence_count": 3
+    },
+    {
+      "title": "Government Incentives and Policy Risks",
+      "direction": "Falling",
+      "description": "Government incentives such as tax credits and rebates are critical for Tesla's business, but they are subject to expiration, reduction, or termination. The loss of these incentives could negatively impact demand for Tesla vehicles and energy storage products. Policy changes favoring domestic manufacturing may also disadvantage Tesla compared to competitors.",
+      "evidence_ids": [
+        7,
+        8,
+        10
+      ],
+      "confidence": 0.9,
+      "evidence": [
+        {
+          "source": "sec_edgar",
+          "title": "Tesla 10-K (2025-01-30)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+          "date": "2025-01-30"
+        },
+        {
+          "source": "sec_edgar",
+          "title": "Tesla 10-K (2026-01-29)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+          "date": "2026-01-29"
+        },
+        {
+          "source": "sec_edgar",
+          "title": "Tesla 10-Q (2025-07-24)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025035806/tsla-20250630.htm",
+          "date": "2025-07-24"
+        }
+      ],
+      "evidence_count": 3
+    },
+    {
+      "title": "Energy Storage and Renewable Energy Expansion",
+      "direction": "Rising",
+      "description": "Tesla's energy storage business is growing, with increasing demand for battery storage systems. The Australian market is expanding, with projects like GreenPoint Energy's 2.5GW BESS and wind projects. Tesla's energy products, including solar and storage systems, are supported by government incentives, though these are at risk of expiration as adoption rates rise.",
+      "evidence_ids": [
+        3,
+        12
+      ],
+      "confidence": 0.8,
+      "evidence": [
+        {
+          "source": "gdelt_news",
+          "title": "Equis launches GreenPoint Energy with 2 . 5GW of BESS & wind",
+          "url": "https://www.energy-storage.news/equis-launches-greenpoint-energy-with-2-5gw-of-bess-and-wind-projects-across-australias-nem/",
+          "date": "2026-05-21"
+        },
+        {
+          "source": "sec_edgar",
+          "title": "Tesla exhibit (2025-04-22)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025018851/exhbit991.htm",
+          "date": "2025-04-22"
+        }
+      ],
+      "evidence_count": 2
+    },
+    {
+      "title": "Regulatory Scrutiny of Autonomous Driving",
+      "direction": "Rising",
+      "description": "Tesla faces increasing regulatory scrutiny over its self-driving safety claims, particularly in Europe, where regulators are considering broader deployment of FSD technology. The timing is critical as European countries coordinate cross-border testing and accelerate autonomous vehicle deployment. This scrutiny is likely to intensify as more cities adopt robotaxi services.",
+      "evidence_ids": [
+        5,
+        14
+      ],
+      "confidence": 0.85,
+      "evidence": [
+        {
+          "source": "gdelt_news",
+          "title": "Tesla Accused of Inflating Self - Driving Safety Claims",
+          "url": "https://oilprice.com/Energy/Energy-General/Tesla-Accused-of-Inflating-Self-Driving-Safety-Claims.html",
+          "date": "2026-06-15"
+        },
+        {
+          "source": "arxiv",
+          "title": "The Era of End-to-End Autonomy: Transitioning from Rule-Based Driving to Large Driving Models",
+          "url": "https://arxiv.org/abs/2603.16050v1",
+          "date": "2026-03-17"
+        }
+      ],
+      "evidence_count": 2
+    }
+  ]
+}

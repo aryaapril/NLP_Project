@@ -1,0 +1,21 @@
+# Collection
+requests
+feedparser
+trafilatura
+beautifulsoup4
+lxml
+pdfplumber
+
+# Embeddings + vector index + hybrid search (Task 2)
+sentence-transformers
+faiss-cpu
+numpy
+rank-bm25
+
+# Local LLM + news sentiment (Tasks 4-6)
+torch
+transformers
+
+# Dashboard
+streamlit
+pandas
