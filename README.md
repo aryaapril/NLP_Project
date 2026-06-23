@@ -39,7 +39,7 @@ graph LR
 
 ```mermaid
 flowchart TD
-    A["COLLECT\n9 public APIs\ncollect.py"] --> B
+    A["COLLECT\n10 sources\ncollect.py"] --> B
     B[(tesla_intel.db)] --> C
     C["CLEAN\nNormalize · SHA1 dedup\nNear-dedup news · Rebalance NHTSA\nprocess.py"] --> D
     D[(tesla_clean.db)] --> E
