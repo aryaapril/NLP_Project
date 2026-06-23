@@ -7,124 +7,54 @@ An AI-powered "CEO advisor" for Tesla. Automatically collects live public inform
 ## System Architecture
 
 ```mermaid
-graph TB
-    subgraph Sources["DATA SOURCES"]
-        SEC[SEC EDGAR<br/>10-K, 10-Q, 8-K]
-        GDELT[GDELT News]
-        GNEWS[Google News]
-        ARXIV[arXiv Research]
-        NHTSA[NHTSA Safety]
-        ST[StockTwits]
-        YF[Yahoo Finance]
-        WIKI[Wikipedia]
-        PDF[Tesla IR PDFs]
-    end
-
-    subgraph Collection["COLLECTION"]
-        COL[collect.py<br/>Unified 9-source collector]
-    end
-
-    subgraph Storage["STORAGE"]
-        RAW[(tesla_intel.db<br/>Raw documents)]
-        CLEAN[(tesla_clean.db<br/>Clean docs + chunks)]
-        FAISS[(faiss.index<br/>Dense vectors)]
-        BM25[(bm25.pkl<br/>Sparse index)]
-    end
-
-    subgraph Processing["PROCESSING PIPELINE"]
-        PROC[process.py<br/>Clean · Dedup · Rebalance]
-        IDX[build_index.py<br/>Chunk · Embed · BM25]
-        SENT[sentiment.py<br/>FinBERT + StockTwits]
-    end
-
-    subgraph Models["MODELS — Local, Open-Source"]
-        BGE[bge-small-en-v1.5<br/>Encoder · 384-dim]
-        QWEN[Qwen3-8B<br/>Decoder · 8B params]
-        FB[FinBERT<br/>Sentiment classifier]
-    end
-
-    subgraph Intelligence["AI INTELLIGENCE ENGINE"]
-        SEARCH[search.py<br/>Hybrid RAG — RRF]
-        ENG[engine.py<br/>Opportunities · Risks · Trends]
-        ADV[advisor.py<br/>Recommendations · Briefing]
-    end
-
-    subgraph Dashboard["STREAMLIT DASHBOARD — app.py"]
-        D1[Company Overview]
-        D2[Market Intelligence]
-        D3[Opportunity Monitor]
-        D4[Risk Monitor]
-        D5[Trend Monitor]
-        D6[Sentiment Analysis]
-        D7[Recommendations]
-        D8[CEO Briefing]
-    end
-
-    Sources --> COL
-    COL --> RAW
-    RAW --> PROC
-    PROC --> CLEAN
-    CLEAN --> IDX
-    CLEAN --> SENT
-    IDX --> FAISS
-    IDX --> BM25
-    BGE -.-> IDX
-    FB -.-> SENT
-    FAISS --> SEARCH
+graph LR
+    SRC["9 Data Sources"] --> COL["collect.py"]
+    COL --> RAW[(tesla_intel.db)]
+    RAW --> PROC["process.py"]
+    PROC --> CLEAN[(tesla_clean.db)]
+    CLEAN --> IDX["build_index.py"]
+    CLEAN --> SENT["sentiment.py"]
+    IDX --> FAISS[(faiss.index)]
+    IDX --> BM25[(bm25.pkl)]
+    SENT --> SJ[(sentiment.json)]
+    BGE["bge-small"] -.-> IDX
+    FB["FinBERT"] -.-> SENT
+    FAISS --> SEARCH["search.py\nHybrid RAG"]
     BM25 --> SEARCH
-    SEARCH --> ENG
-    QWEN -.-> ENG
-    QWEN -.-> ADV
-    ENG --> ADV
-    ENG --> Dashboard
-    ADV --> Dashboard
-    SENT --> Dashboard
-    CLEAN --> Dashboard
-
-    style Sources fill:#161b22,stroke:#1f6feb,color:#e6edf3
-    style Collection fill:#161b22,stroke:#d29922,color:#e6edf3
-    style Storage fill:#161b22,stroke:#3fb950,color:#e6edf3
-    style Processing fill:#161b22,stroke:#d29922,color:#e6edf3
-    style Models fill:#161b22,stroke:#6e40c9,color:#e6edf3
-    style Intelligence fill:#161b22,stroke:#E82127,color:#e6edf3
-    style Dashboard fill:#161b22,stroke:#E82127,color:#e6edf3
+    SEARCH --> ENG["engine.py"]
+    QWEN["Qwen3-8B"] -.-> ENG
+    QWEN -.-> ADV["advisor.py"]
+    ENG --> IJ[(intelligence.json)]
+    IJ --> ADV
+    ADV --> OJ[(recommendations.json\nbriefing.json)]
+    IJ --> DASH["app.py\nDashboard"]
+    OJ --> DASH
+    SJ --> DASH
+    CLEAN --> DASH
 ```
 
 ---
 
-## Data Flow Diagram
+## Data Flow
 
 ```mermaid
 flowchart TD
-    A["① COLLECT<br/>9 public APIs"] -->|"434 raw docs"| B[(tesla_intel.db)]
-    B -->|"read raw"| C["② CLEAN<br/>Normalize · SHA1 dedup · Near-dedup news<br/>Rebalance NHTSA · Normalize dates"]
-    C -->|"419 clean docs"| D[(tesla_clean.db)]
-    D -->|"read clean"| E["③ INDEX<br/>Chunk 900c/150 overlap → bge-small embed<br/>→ FAISS cosine + BM25 keyword"]
-    E -->|"5,025 chunks"| F[(faiss.index + bm25.pkl)]
-    D -->|"read headlines + content"| G["④ SENTIMENT<br/>FinBERT on news · StockTwits labels"]
-    G --> H[(sentiment.json)]
-    F -->|"hybrid retrieve"| I["⑤ INTELLIGENCE<br/>search.py RRF → evidence → Qwen3-8B<br/>→ structured opportunities, risks, trends"]
-    I --> J[(intelligence.json)]
-    J -->|"findings"| K["⑥ RECOMMEND<br/>Qwen3-8B → prioritized recommendations<br/>+ CEO briefing paragraphs"]
-    K --> L[(recommendations.json<br/>briefing.json)]
-    H --> M["⑦ DASHBOARD<br/>Streamlit · 8 sections"]
+    A["COLLECT\n9 public APIs\ncollect.py"] --> B
+    B[(tesla_intel.db)] --> C
+    C["CLEAN\nNormalize · SHA1 dedup\nNear-dedup news · Rebalance NHTSA\nprocess.py"] --> D
+    D[(tesla_clean.db)] --> E
+    D --> G
+    E["INDEX\nChunk 900c / 150 overlap\nbge-small embed → FAISS\nBM25 keyword\nbuild_index.py"] --> F
+    F[(faiss.index\nbm25.pkl)] --> I
+    G["SENTIMENT\nFinBERT on headlines\nStockTwits labels\nsentiment.py"] --> H
+    H[(sentiment.json)] --> M
+    I["INTELLIGENCE\nHybrid RAG — RRF fusion\nQwen3-8B extraction\nengine.py"] --> J
+    J[(intelligence.json)] --> K
     J --> M
-    L --> M
-    D -->|"news, prices, wiki"| M
-
-    style A fill:#1f6feb,stroke:#1f6feb,color:#fff
-    style C fill:#d29922,stroke:#d29922,color:#fff
-    style E fill:#d29922,stroke:#d29922,color:#fff
-    style G fill:#6e40c9,stroke:#6e40c9,color:#fff
-    style I fill:#E82127,stroke:#E82127,color:#fff
-    style K fill:#E82127,stroke:#E82127,color:#fff
-    style M fill:#E82127,stroke:#E82127,color:#fff
-    style B fill:#3fb950,stroke:#3fb950,color:#000
-    style D fill:#3fb950,stroke:#3fb950,color:#000
-    style F fill:#3fb950,stroke:#3fb950,color:#000
-    style H fill:#3fb950,stroke:#3fb950,color:#000
-    style J fill:#3fb950,stroke:#3fb950,color:#000
-    style L fill:#3fb950,stroke:#3fb950,color:#000
+    K["RECOMMEND\nQwen3-8B synthesis\nRecommendations + CEO Briefing\nadvisor.py"] --> L
+    L[(recommendations.json\nbriefing.json)] --> M
+    D --> M
+    M["DASHBOARD\nStreamlit · 8 sections\napp.py"]
 ```
 
 ---
@@ -158,7 +88,7 @@ streamlit run app.py --server.address 0.0.0.0 --server.port 8501
 | Embedding model | `BAAI/bge-small-en-v1.5` (encoder-only, 384-dim) | Semantic chunk embeddings |
 | Reasoning LLM | `Qwen/Qwen3-8B` (decoder-only, 8B params) | Analysis, recommendations, briefing |
 | Sentiment model | `ProsusAI/finbert` (encoder-only, fine-tuned BERT) | Finance-tuned news sentiment |
-| LLM inference | HuggingFace `transformers` + PyTorch SDPA | Local GPU, no paid API |
+| LLM inference | HuggingFace `transformers` + PyTorch SDPA | Local GPU |
 | Dashboard | Streamlit | 8-section executive UI |
 | Data collection | `requests`, `feedparser`, `trafilatura`, `pdfplumber` | Multi-source scraping + PDF extraction |
 
@@ -174,15 +104,13 @@ streamlit run app.py --server.address 0.0.0.0 --server.port 8501
 
 **IndexFlatIP over HNSW** — Exact exhaustive search. At 5,025 vectors this is instant. Approximate indexes only needed at 100K+ vectors.
 
-**Qwen3-8B via transformers + SDPA** — vLLM failed (flash-attn ABI mismatch). Transformers with PyTorch SDPA attention bypasses flash-attn, needs no server, produces identical output.
+**Qwen3-8B via transformers + SDPA** — An advanced decoder-only transformer. Loading the model via the transformers library, ensures seamless native Python integration within the RAG pipeline. Additionally enforcing PyTorch’s SDPA accelerates the attention mechanism and optimizes VRAM utilization, enabling highly efficient, production-ready inference..
 
 **temperature=0.2** — Low temperature = grounded, deterministic outputs. Critical for evidence-based reasoning.
 
 **900-char chunks, 150 overlap** — ~200 tokens per chunk. Large enough for one idea, small enough for precise retrieval. Overlap prevents boundary-split ideas from being lost.
 
 **FinBERT over generic sentiment** — Financial language is specialized. "Missed on deliveries" is negative in finance, neutral in plain English.
-
-**NHTSA complaints capped at 30** — 164 raw complaints were 38% of corpus. Kept top 30 by severity (crashes, fires, deaths, FSD keywords) to prevent retrieval flooding.
 
 **Precomputed intelligence** — Pipeline generates JSON once; dashboard reads instantly. Separates compute from display.
 
